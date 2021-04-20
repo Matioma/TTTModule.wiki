@@ -31,6 +31,7 @@ The complexity of collision detection
 | ------------- | ------------- |
 | ![AlignedBox](https://user-images.githubusercontent.com/23185316/115377017-82d17780-a1cf-11eb-8f69-124c211dde1e.jpg) | ![Sphere](https://user-images.githubusercontent.com/23185316/115377068-8d8c0c80-a1cf-11eb-8d35-a76afb6637db.jpg) |
 
+
 Collision Detection of each specific pair has a Complexity of: <em>O(1)</em>
 
 <p>The main complexity comes when we have to compute the bounding box which involves checking all the vertices so:
