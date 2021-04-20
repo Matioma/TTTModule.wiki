@@ -33,6 +33,8 @@ The complexity of collision detection
 
 Collision Detection of each specific pair has a Complexity of: <em>O(1)</em>
 
+The main complexity comes when we have to compute the bounding box which involves checking all the vertices so:
+Bounding volume complexity is: <em>O(n)</em>
 
 
 
