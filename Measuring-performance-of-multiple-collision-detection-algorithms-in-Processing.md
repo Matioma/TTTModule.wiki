@@ -33,8 +33,11 @@ The complexity of collision detection
 
 Collision Detection of each specific pair has a Complexity of: <em>O(1)</em>
 
-The main complexity comes when we have to compute the bounding box which involves checking all the vertices so:
-Bounding volume complexity is: <em>O(n)</em>
+<p>The main complexity comes when we have to compute the bounding box which involves checking all the vertices so:
+Bounding volume complexity is: <em>O(n)</em> <br>
+<dfn>n</dfn> - number of verticies
+</p>
+<p>If the objects do not have rotation changed during the simulation we can cache the values. However, in case of rotation being applied, we will have to recalculate the bounding box for AxisAlignedBoundingBox collider </p>
 
 
 
