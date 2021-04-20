@@ -1,4 +1,4 @@
-<p>The goal of this repository is to determine and analyze the performance of collision detection algorithms such as: Sphere Collision, Box Collision, SAT combination of those, and add Octrees to the simulation.</p>
+<p>The goal of this repository is to determine and analyze the performance of collision detection algorithms such as: Sphere Collision, Box Collision, SAT, combination of those, and add Octrees to the simulation.</p>
 
 ![Performance](https://user-images.githubusercontent.com/23185316/115262958-4cdfb500-a135-11eb-8243-3ddb0835c27b.jpg)
 
@@ -31,7 +31,6 @@ The complexity of collision detection
 | ------------- | ------------- |
 | ![AlignedBox](https://user-images.githubusercontent.com/23185316/115377017-82d17780-a1cf-11eb-8f69-124c211dde1e.jpg) | ![Sphere](https://user-images.githubusercontent.com/23185316/115377068-8d8c0c80-a1cf-11eb-8d35-a76afb6637db.jpg) |
 
-
 Collision Detection of each specific pair has a Complexity of: <em>O(1)</em>
 
 <p>The main complexity comes when we have to compute the bounding box which involves checking all the vertices so:
@@ -40,10 +39,21 @@ Bounding volume complexity is: <em>O(n)</em> <br>
 </p>
 <p>If the objects do not have rotation changed during the simulation we can cache the values. However, in case of rotation being applied, we will have to recalculate the bounding box for AxisAlignedBoundingBox collider </p>
 
-
 | SAT |
 | ------------- |
 |![SAT](https://user-images.githubusercontent.com/23185316/115388053-b9ad8a80-a1db-11eb-892a-15855937ce5f.jpg)  | 
 
+O(n + m) = n + m + n*m  
+<ul>
+<li><dfn>n</dfn> - number of normals of the first mesh</li>
+<li><dfn>m</dfn> - number of normals of the second mesh</li>
+</ul>
+
+
+Simulation using Octrees:
+
+| Octree with BoundingBox|
+| ------------- |
+|![OCtree](https://user-images.githubusercontent.com/23185316/115410132-ab1e9d80-a1f2-11eb-9eee-e7a2280dd1a9.png) | 
 
 
