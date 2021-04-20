@@ -11,3 +11,19 @@ The goal of this repository is to determine and analyze the performance of colli
 | ------------- | ------------- |
 | ![AlignedBox](https://user-images.githubusercontent.com/23185316/115377017-82d17780-a1cf-11eb-8f69-124c211dde1e.jpg) | ![Sphere](https://user-images.githubusercontent.com/23185316/115377068-8d8c0c80-a1cf-11eb-8d35-a76afb6637db.jpg) 
 
+First, simulation involves checking all the pairs of objects for collision.
+
+```
+  void DetectCollision(){
+    for(int i=0; i< objects.size()-1;i++){
+      for(int j=i+1; j<objects.size(); j++){
+        CollisionInfo colInfo =collisionDetectionMethod(objects.get(i),objects.get(j));
+        if(colInfo!=null){
+          ResolveCollision(colInfo);
+        }
+      }
+    }
+  }
+```
+O(n)  = (n-1)*(n-1)  = n<sup>2</sup>-2n+1 &asymp; n<sup>2</sup>  
+
