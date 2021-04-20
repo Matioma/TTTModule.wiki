@@ -1,17 +1,13 @@
-The goal of this repository is to determine and analyze the performance of collision detection algorithms such as: Sphere Collision, Box Collision, SAT combination of those, and add Octrees to the simulation.
+<p>The goal of this repository is to determine and analyze the performance of collision detection algorithms such as: Sphere Collision, Box Collision, SAT combination of those, and add Octrees to the simulation.</p>
 
 ![Performance](https://user-images.githubusercontent.com/23185316/115262958-4cdfb500-a135-11eb-8243-3ddb0835c27b.jpg)
 
 
 
-1. Sphere and Aligned Axis Bounding box
+1. Simulation Without Octrees
 
 
-| AxisAlignedBoundingBox | Sphere |
-| ------------- | ------------- |
-| ![AlignedBox](https://user-images.githubusercontent.com/23185316/115377017-82d17780-a1cf-11eb-8f69-124c211dde1e.jpg) | ![Sphere](https://user-images.githubusercontent.com/23185316/115377068-8d8c0c80-a1cf-11eb-8d35-a76afb6637db.jpg) 
-
-First, simulation involves checking all the pairs of objects for collision.
+The simulation involves checking all the pairs of objects for collision.
 
 ```
   void DetectCollision(){
@@ -25,5 +21,19 @@ First, simulation involves checking all the pairs of objects for collision.
     }
   }
 ```
-O(n)  = (n-1)*(n-1)  = n<sup>2</sup>-2n+1 &asymp; n<sup>2</sup>  
+The complexity of collision detection
+<em>O(n<sup>2</sup>)</em> = (n-1)*(n-1)  = n<sup>2</sup>-2n+1 
+
+<p><dfn>n</dfn> - number of objects that can collide</p>
+
+
+| AxisAlignedBoundingBox | Sphere |
+| ------------- | ------------- |
+| ![AlignedBox](https://user-images.githubusercontent.com/23185316/115377017-82d17780-a1cf-11eb-8f69-124c211dde1e.jpg) | ![Sphere](https://user-images.githubusercontent.com/23185316/115377068-8d8c0c80-a1cf-11eb-8d35-a76afb6637db.jpg) |
+
+Collision Detection of each specific pair has a Complexity of: <em>O(1)</em>
+
+
+
+
 
