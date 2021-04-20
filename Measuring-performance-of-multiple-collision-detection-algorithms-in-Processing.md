@@ -7,7 +7,7 @@ The goal of this repository is to determine and analyze the performance of colli
 1. Sphere and Aligned Axis Bounding box
 
 
-| Sphere  | AxisAlignedBounding Box |
+| AxisAlignedBoundingBox | Sphere |
 | ------------- | ------------- |
-| ![Sphere](https://user-images.githubusercontent.com/23185316/115375574-389bc680-a1ce-11eb-8273-7b5cddf2fbe4.png)  | 
-![AlignedBox](https://user-images.githubusercontent.com/23185316/115376170-c2e42a80-a1ce-11eb-9558-64684f91d71a.png)  |
+| ![AlignedBox](https://user-images.githubusercontent.com/23185316/115377017-82d17780-a1cf-11eb-8f69-124c211dde1e.jpg) | ![Sphere](https://user-images.githubusercontent.com/23185316/115377068-8d8c0c80-a1cf-11eb-8d35-a76afb6637db.jpg) 
+
