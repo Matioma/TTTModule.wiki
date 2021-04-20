@@ -40,5 +40,9 @@ Bounding volume complexity is: <em>O(n)</em> <br>
 <p>If the objects do not have rotation changed during the simulation we can cache the values. However, in case of rotation being applied, we will have to recalculate the bounding box for AxisAlignedBoundingBox collider </p>
 
 
+| SAT |
+| ------------- |
+|![SAT](https://user-images.githubusercontent.com/23185316/115388053-b9ad8a80-a1db-11eb-892a-15855937ce5f.jpg)  | 
+
 
 
