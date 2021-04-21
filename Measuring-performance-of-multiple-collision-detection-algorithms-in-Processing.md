@@ -12,8 +12,7 @@ For this evaluation, I have set up different simulations using different collisi
 <li> SAT</li>
 <li> Combination of Axis Aligned bounding box with SAT</li> 
 <li> Octree space partitioning , with depths of 1,2,3,and 4 , together with SAT</li>
-<
-
+<li> Octree space partitioning  width depth of 3 together with Axis Aligned bounding box and SAT</li>
 </ul>
 
 ![SimulationResults](https://user-images.githubusercontent.com/23185316/115545084-aebe2d00-a2a3-11eb-8654-5b0e1dfa072f.jpg)
