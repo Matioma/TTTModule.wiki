@@ -1,10 +1,20 @@
-
 ##  Evaluation Proposal:
 This repository has the goal to determine and analyze the performance of collision detection algorithms such as Sphere Collision, Box Collision, SAT, and a combination of those with space partitioning using Octrees.
 
+## Justification:
+Collision detection is the basis for a wide variety of applications such as video games, physics simulations, engineering, animations (Ericson, C. (2004)). As a game developer, I should be aware of the performance consequences, for the game, by using different colliders/ collision detection algorithms.
 
+## Description
+For this evaluation, I have set up different simulations using different collision detection algorithms, within <em>Processing</em> environment, such as:
+<ul>
+<li> Sphere</li>
+<li> Axis Aligned bounding Box</li>
+<li> SAT</li>
+<li> Combination of Axis Aligned bounding box with SAT</li> 
+<li> Octree space partitioning , with depths of 1,2,3,and 4 , together with SAT</li>
+<
 
-
+</ul>
 
 ![SimulationResults](https://user-images.githubusercontent.com/23185316/115545084-aebe2d00-a2a3-11eb-8654-5b0e1dfa072f.jpg)
 
@@ -62,3 +72,5 @@ Simulation using Octrees:
 |![OCtree](https://user-images.githubusercontent.com/23185316/115547393-8126b300-a2a6-11eb-83b2-ed871c7402df.png) | 
 
 
+## Refrences
+1. Ericson, C. (2004). Real-Time Collision Detection (The Morgan Kaufmann Series in Interactive 3-D Technology) (HAR/CDR ed.). CRC Press. https://www.amazon.com/Real-Time-Collision-Detection-Morgan-C-Ericson/dp/B0040PKLLE
