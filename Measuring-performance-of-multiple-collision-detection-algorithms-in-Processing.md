@@ -15,7 +15,7 @@ For this evaluation, I have set up different simulations using different collisi
 <li> Octree space partitioning  width depth of 3 together with Axis Aligned bounding box and SAT</li>
 </ul>
 
-![SimulationResults](https://user-images.githubusercontent.com/23185316/115545084-aebe2d00-a2a3-11eb-8654-5b0e1dfa072f.jpg)
+![Performance](https://user-images.githubusercontent.com/23185316/115566099-4169c680-a2ba-11eb-8401-0a09b5eb9603.png)
 
 
 1. Simulation Without Octrees
