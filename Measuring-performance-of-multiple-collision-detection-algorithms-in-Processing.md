@@ -1,4 +1,9 @@
-<p>The goal of this repository is to determine and analyze the performance of collision detection algorithms such as: Sphere Collision, Box Collision, SAT, combination of those, and add Octrees to the simulation.</p>
+
+##  Evaluation Proposal:
+This repository has the goal to determine and analyze the performance of collision detection algorithms such as Sphere Collision, Box Collision, SAT, and a combination of those with space partitioning using Octrees.
+
+
+
 
 
 ![SimulationResults](https://user-images.githubusercontent.com/23185316/115545084-aebe2d00-a2a3-11eb-8654-5b0e1dfa072f.jpg)
@@ -54,6 +59,6 @@ Simulation using Octrees:
 
 | Octree with BoundingBox|
 | ------------- |
-|![OCtree](https://user-images.githubusercontent.com/23185316/115410132-ab1e9d80-a1f2-11eb-9eee-e7a2280dd1a9.png) | 
+|![OCtree](https://user-images.githubusercontent.com/23185316/115547393-8126b300-a2a6-11eb-83b2-ed871c7402df.png) | 
 
 
