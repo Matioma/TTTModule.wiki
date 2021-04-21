@@ -64,11 +64,15 @@ O(n + m) = n + m + n*m
 </ul>
 
 
-Simulation using Octrees:
+2. Simulation using Octrees:
 
 | Octree with BoundingBox|
 | ------------- |
 |![OCtree](https://user-images.githubusercontent.com/23185316/115547393-8126b300-a2a6-11eb-83b2-ed871c7402df.png) | 
+
+The complexity of collision detection is:
+O(nlog<sub>2</sub>n)
+
 
 
 ## Refrences
