@@ -93,7 +93,7 @@ Considering conclusions #1 and #2 we can also see that the performance is also a
 So the next test I intend to perform is by changing the size of the world from 300x300x300 unit to 600x600x600 and check the performance changes compared to previous results. And gave the following result:
 
 ![PerformanceBySpace](https://user-images.githubusercontent.com/23185316/115697454-dffe3200-a363-11eb-82a9-ff5290925225.jpg)
-So just increasing the distance between objects improved the performance from 770 objects with 26FPS to 1900 objects with 30FPS.
+<p>So just increasing the distance between objects improved the performance from 770 objects with 26FPS to 1900 objects with 30FPS.</p>
 
 ## Refrences
 1. Ericson, C. (2004). Real-Time Collision Detection (The Morgan Kaufmann Series in Interactive 3-D Technology) (HAR/CDR ed.). CRC Press. https://www.amazon.com/Real-Time-Collision-Detection-Morgan-C-Ericson/dp/B0040PKLLE
