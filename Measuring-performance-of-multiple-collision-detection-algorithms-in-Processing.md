@@ -90,7 +90,7 @@ O(nlog<sub>2</sub>n)
 
 Considering conclusions #1 and #2 we can also see that the performance is also affected by how close the objects are to each other (which can cause overlapping with multiple spaces. 
 
-So the next text I intend to perform is by changing the size of the world from 300x300x300 unit  to 600x600x600 and check the performance changes compared to previous results.
+So the next test I intend to perform is by changing the size of the world from 300x300x300 unit  to 600x600x600 and check the performance changes compared to previous results.
 
 
 
