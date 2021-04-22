@@ -80,7 +80,7 @@ O(nlog<sub>2</sub>n)
 
 
 ## Performance results and Analysis:
-![Performance](https://user-images.githubusercontent.com/23185316/115566099-4169c680-a2ba-11eb-8401-0a09b5eb9603.png)
+![Performance](https://user-images.githubusercontent.com/23185316/115693225-0621d300-a360-11eb-8945-642141bf2a8d.jpg)
 
 Using Octree obviously is faster when comparing "Octree D(3) and axisAlignedBoundingBox" with "axisAlignedBoundingBox". By maintaining the same Framerate the Octree detects collision of 5000 objects vs axisAlignedBoundingBox with only 1450 objects.
 
