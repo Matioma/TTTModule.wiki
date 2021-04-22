@@ -90,7 +90,9 @@ O(nlog<sub>2</sub>n)
 
 Considering conclusions #1 and #2 we can also see that the performance is also affected by how close the objects are to each other (which can cause overlapping with multiple spaces. 
 
-So the next test I intend to perform is by changing the size of the world from 300x300x300 unit  to 600x600x600 and check the performance changes compared to previous results.
+So the next test I intend to perform is by changing the size of the world from 300x300x300 unit to 600x600x600 and check the performance changes compared to previous results. And gave the following result:
+
+![PerformanceBySpace](https://user-images.githubusercontent.com/23185316/115697454-dffe3200-a363-11eb-82a9-ff5290925225.jpg)
 
 
 
