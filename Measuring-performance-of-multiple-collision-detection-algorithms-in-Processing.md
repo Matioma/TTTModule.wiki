@@ -82,9 +82,16 @@ O(nlog<sub>2</sub>n)
 ## Performance results and Analysis:
 ![Performance](https://user-images.githubusercontent.com/23185316/115693225-0621d300-a360-11eb-8945-642141bf2a8d.jpg)
 
-Using Octree obviously is faster when comparing "Octree D(3) and axisAlignedBoundingBox" with "axisAlignedBoundingBox". By maintaining the same Framerate the Octree detects collision of 5000 objects vs axisAlignedBoundingBox with only 1450 objects.
+1. Using Octree obviously is faster when comparing "Octree D(3) and axisAlignedBoundingBox" with "axisAlignedBoundingBox". By maintaining the same Framerate the Octree detects collision of 5000 objects vs axisAlignedBoundingBox with only 1450 objects.
 
- The strange fact is that using (Octree + Box + SAT) gives a smaller performance than Box+Sat. By presenting a result of 240 objects vs 500. The main reasons that could cause this unexpected results are: SAT algorithm is not 
+2. The strange fact is that using (Octree + Box + SAT) gives similar performance to Box+Sat. By presenting a result of 770 objects-26FPS vs 770objects-28FPS. The main reason that could cause these unexpected results are: Objects overlap multiple subspaces 
+
+3. We can see the performance gains start to diminish by increasing the depth of the octree, the depth of 4 gives similar results to a depth of 3.
+
+Considering conclusions #1 and #2 we can also see that the performance is also affected by how close the objects are to each other (which can cause overlapping with multiple spaces. 
+
+So the next text I intend to perform is by changing the size of the world from 300x300x300 unit  to 600x600x600 and check the performance changes compared to previous results.
+
 
 
 ## Refrences
