@@ -73,6 +73,11 @@ O(n + m) = n + m + n*m
 The complexity of collision detection is:
 O(nlog<sub>2</sub>n)
 
+## Hypothesis
+* Combination of Octrees together with Axis aligned box and SAT should outperform using just AxisAlignedBoundingBox with SAT. 
+* The AxisAlignedBoundingBox should have a similar performance to the Sphere collision detection.
+* Increasing the depth of the octree should at some point affect the performance negatively. 
+
 
 ## Performance results:
 ![Performance](https://user-images.githubusercontent.com/23185316/115566099-4169c680-a2ba-11eb-8401-0a09b5eb9603.png)
