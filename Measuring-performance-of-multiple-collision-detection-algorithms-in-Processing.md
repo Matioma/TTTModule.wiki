@@ -79,10 +79,12 @@ O(nlog<sub>2</sub>n)
 * Increasing the depth of the octree should at some point affect the performance negatively. 
 
 
-## Performance results:
+## Performance results and Analysis:
 ![Performance](https://user-images.githubusercontent.com/23185316/115566099-4169c680-a2ba-11eb-8401-0a09b5eb9603.png)
 
+Using Octree obviously is faster when comparing "Octree D(3) and axisAlignedBoundingBox" with "axisAlignedBoundingBox". By maintaining the same Framerate the Octree detects collision of 5000 objects vs axisAlignedBoundingBox with only 1450 objects.
 
+ The strange fact is that using (Octree + Box + SAT) gives a smaller performance than Box+Sat. By presenting a result of 240 objects vs 500. The main reasons that could cause this unexpected results are: SAT algorithm is not 
 
 
 ## Refrences
